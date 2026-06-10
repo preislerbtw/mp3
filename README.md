@@ -1,23 +1,37 @@
 # 🎵 MP3 Downloader
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python)
-![Status](https://img.shields.io/badge/Status-Working-success?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
-Um downloader simples feito em Python que permite baixar o áudio de vídeos do YouTube e salvá-lo em formato MP3.
+A simple Python application that downloads audio from YouTube videos and saves it as an MP3 file.
 
 ---
 
-## ✨ Funcionalidades
+## 📖 About
 
-- 📥 Download de áudio de vídeos do YouTube
-- 🎵 Conversão automática para MP3
-- 📂 Escolha do diretório de destino
-- ⚡ Simples e rápido de usar
+This project was created to provide a quick and easy way to download audio from YouTube videos using Python and the `pytubefix` library.
+
+The program allows users to:
+
+- Download audio-only streams from YouTube videos
+- Save files in a custom directory
+- Automatically rename the downloaded file to `.mp3`
+- Use a simple command-line interface
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## ✨ Features
+
+- 🎵 Download audio from YouTube videos
+- 📥 Fast and lightweight
+- 📂 Choose your download destination
+- 🔄 Automatic MP3 file renaming
+- 🖥️ Easy-to-use terminal interface
+
+---
+
+## 🛠️ Built With
 
 - Python 3
 - pytubefix
@@ -25,21 +39,21 @@ Um downloader simples feito em Python que permite baixar o áudio de vídeos do 
 
 ---
 
-## 📦 Instalação
+## 📦 Installation
 
-Clone este repositório:
+Clone the repository:
 
 ```bash
 git clone https://github.com/preislerbtw/mp3.git
 ```
 
-Entre na pasta do projeto:
+Navigate to the project folder:
 
 ```bash
 cd mp3
 ```
 
-Instale as dependências:
+Install the required dependency:
 
 ```bash
 pip install pytubefix
@@ -47,27 +61,27 @@ pip install pytubefix
 
 ---
 
-## 🚀 Como Usar
+## 🚀 Usage
 
-Execute o script:
+Run the script:
 
 ```bash
 python mp3.py
 ```
 
-Digite a URL do vídeo do YouTube:
+Enter the YouTube video URL when prompted:
 
 ```text
 Enter the Youtube video URL:
 ```
 
-Escolha o diretório de destino ou pressione Enter para salvar na pasta atual:
+Choose a destination folder or leave it blank to use the current directory:
 
 ```text
 Enter destination (leave blank for current directory)
 ```
 
-Após o download:
+Once the download is complete, you will see:
 
 ```text
 Video Title has been successfully downloaded!
@@ -75,7 +89,7 @@ Video Title has been successfully downloaded!
 
 ---
 
-## 📁 Estrutura do Projeto
+## 📂 Project Structure
 
 ```text
 mp3/
@@ -86,15 +100,15 @@ mp3/
 
 ---
 
-## ⚠️ Aviso
+## ⚠️ Disclaimer
 
-Este projeto destina-se apenas para fins educacionais e pessoais.
+This project is intended for educational and personal use only.
 
-Respeite os direitos autorais e os Termos de Serviço do YouTube ao utilizar esta aplicação.
+Please respect YouTube's Terms of Service and copyright laws when downloading content.
 
 ---
 
-## 👨‍💻 Autor
+## 👨‍💻 Author
 
 **Preisler**
 
@@ -102,14 +116,26 @@ GitHub: https://github.com/preislerbtw
 
 ---
 
-## ⭐ Apoie o Projeto
+## 🤝 Contributing
 
-Se este projeto foi útil para você, considere deixar uma estrela no repositório.
+Contributions, issues, and feature requests are welcome.
 
-```bash
-⭐ Star the repository
-```
+Feel free to fork this repository and submit a pull request.
 
 ---
 
-Feito com ❤️ usando Python.
+## ⭐ Support
+
+If you found this project useful, consider giving it a star on GitHub.
+
+It helps support future development and motivates new features.
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+Made with ❤️ using Python.
